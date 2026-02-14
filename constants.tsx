@@ -9,7 +9,7 @@ export const PERSONAL_INFO = {
   tagline: "Turning complex marketing systems into performance and impact.",
   email: "m.elboukhari@afflatus.ma",
   linkedin: "https://linkedin.com/in/elboukharimohammed",
-  heroImage: "photo.jpg" // Local high-resolution professional photo
+  heroImage: "/photo.jpg" // Local high-resolution professional photo from public folder
 };
 
 export const EXPERIENCES: Experience[] = [
